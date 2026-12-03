@@ -7,4 +7,5 @@
 # HOW TO DOWNLOAD
 # You need to extract the zip file. Then, you need to cut or copy the html, css and javascript files into the root of the folder.
 # ITS VERY IMPORTANT OR ELSE IT WILL NOT RUN TOGETHER.
+# IF DOWNLOADED FROM GITHUB, MAKE AN IMAGES FOLDER.
 # Like that, the website will run with everything integrated in it.
